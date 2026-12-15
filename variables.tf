@@ -1,9 +1,9 @@
 variable "bucket_name" {
-  description = "The name of the S3 bucket"
+  description = "Name of the S3 bucket"
   type        = string
-
 }
+
 variable "project_name" {
-  description = "The name of the project"
+  description = "Project name for resource tagging"
   type        = string
 }
